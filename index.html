@@ -7,7 +7,7 @@
     <link rel="apple-touch-icon" href="image.png">
     <meta name="title" content="SIMPLITIX | Premium Automation Ecosystem">
     <meta name="description" content="Precision tools for finance professionals. Simplify 100GB SQL processing, Schedule III reporting, and complex data workflows.">
-    <meta name="keywords" content="SimpliSql, SimpliFin, SimpliTrip, Finance Automation, SQL Processor, PDF Editor, Gmail Cleaner">
+    <meta name="keywords" content="SimpliSql, SimpliFin, SimpliTrip, SimpliBye, Finance Automation, SQL Processor, PDF Editor, Gmail Cleaner">
     <meta name="author" content="Chandan">
 
     <meta property="og:type" content="website">
@@ -209,7 +209,7 @@
         .toolbar { flex-wrap: wrap; gap: 20px; margin-bottom: 22px; }
         .filters {
             display: grid;
-            grid-template-columns: repeat(6, minmax(0, 1fr));
+            grid-template-columns: repeat(7, 1fr);
             width: 100%;
             background: var(--soft);
             border: 1px solid var(--line);
@@ -223,6 +223,7 @@
             min-height: 56px;
             font-size: .915rem;
             font-weight: 600;
+            white-space: nowrap;
             margin: -1px;
             border: 1px solid transparent;
             border-radius: 12px;
@@ -269,6 +270,7 @@
         #analyzer { --tone: #91de99; }
         #mail { --tone: #a8b6ff; }
         #trip { --tone: #f5a6cf; }
+        #bye { --tone: #bd9cff; }
         .card:is(:hover, :focus-within) {
             border-color: color-mix(in srgb, var(--tone) 52%, var(--line));
             box-shadow: 0 12px 35px #05251e15;
@@ -325,6 +327,7 @@
         .actions { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line); justify-content: space-between; }
         .actions a { justify-content: center; gap: 6px; min-height: 40px; color: var(--muted); font-size: .84rem; font-weight: 600; }
         .actions .btn { padding: 0 14px; color: var(--text); border-radius: 8px; }
+        #bye .actions .btn { width: 100%; }
         .actions .icon { width: 17px; height: 17px; }
         .actions a:hover, summary:hover, .contact-links a:hover, .to-top:hover { color: var(--accent); }
         @container (max-width: 310px) {
@@ -486,6 +489,7 @@
             <symbol id="pie" viewBox="0 0 24 24"><path d="M10 3a9.5 9.5 0 1 0 11 11H10ZM14 2v8h8a9.5 9.5 0 0 0-8-8Z"/></symbol>
             <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
             <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+            <symbol id="gamepad" viewBox="0 0 24 24"><path d="M7.5 5h9c2.1 0 3.6 1.6 4.1 4l1.2 7c.5 2.7-2.3 4.2-4 2.3L15 15H9l-2.8 3.3c-1.7 1.9-4.5.4-4-2.3l1.2-7c.5-2.4 2-4 4.1-4ZM6 10h4m-2-2v4m7-1h.1m2-2h.1"/></symbol>
         </defs>
     </svg>
 
@@ -739,6 +743,7 @@
             	    </button>
             	    <button data-filter="data" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#database"/></svg>Data</button>
             	    <button data-filter="travel" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Travel</button>
+            	    <button data-filter="games" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#gamepad"/></svg>Games</button>
             	    <button data-filter="finance" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#chart"/></svg>Finance</button>
             	    <button data-filter="files" aria-pressed="false">
             	        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></svg>
@@ -815,6 +820,28 @@
             	            <a href="mailto:info.simplitix@gmail.com?subject=SimpliTrip%20access%20request&amp;body=Hi%20Simplitix%2C%0D%0A%0D%0APlease%20grant%20me%20access%20to%20SimpliTrip.%0D%0A%0D%0AThank%20you%21" class="btn" aria-label="Request access to SimpliTrip by email" title="Email info.simplitix@gmail.com"><svg class="icon" aria-hidden="true"><use href="#envelope"/></svg>Request access</a>
             	            <a href="https://sites.google.com/view/simplitrip/simplitrip" target="_blank" rel="noopener">Website<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
             	            <a href="https://www.instagram.com/reel/Dg2Z6tEhRcF/" class="video" target="_blank" rel="noopener" title="Watch SimpliTrip on Instagram"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Video</a>
+            	        </div>
+            	    </div>
+                </article>
+
+                <article class="card" id="bye" data-category="games">
+            	    <div class="card-header">
+            	        <span class="tile"><svg class="icon" aria-hidden="true"><use href="#gamepad"/></svg></span>
+            	        <h3>SimpliBye</h3>
+            	        <span class="version">Web</span>
+            	    </div>
+            	    <div class="release">
+            	        <p>Choose from 50 games and personalize a farewell for your team.</p>
+            	        <details>
+            	            <summary>Key features</summary>
+            	            <ul>
+            	                <li>Play sports, racing, arcade, and skill games in your browser.</li>
+            	                <li>Add a farewell message and up to five gifts that unlock as players score.</li>
+            	                <li>Download your game as an HTML file to share and play offline.</li>
+            	            </ul>
+            	        </details>
+            	        <div class="actions">
+            	            <a href="https://sites.google.com/view/simplibye/simiplibye" class="btn" target="_blank" rel="noopener" aria-label="Launch SimpliBye in a new tab">Launch<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
             	        </div>
             	    </div>
                 </article>
